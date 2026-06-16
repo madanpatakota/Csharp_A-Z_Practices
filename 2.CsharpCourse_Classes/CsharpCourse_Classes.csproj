@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{481B95D2-FF38-4692-AEA0-3011E1421D10}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CsharpCourse_Classes</RootNamespace>
+    <AssemblyName>CsharpCourse_Classes</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>Family2.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="11.Polymorphism\2.RunTime - Virutal.cs" />
+    <Compile Include="9.Abstraction\Vehicle.cs" />
+    <Compile Include="11.Polymorphism\3.Practices_Runtime_via_Abstract\2.RunTime.cs" />
+    <Compile Include="11.Polymorphism\2.RunTime.cs" />
+    <Compile Include="2.ClassArrayAndPublicDemo.cs" />
+    <Compile Include="1.1.FieldsBasics.cs" />
+    <Compile Include="3.1.ConstructorDemo.cs" />
+    <Compile Include="3.2.ConstReadonlyDemo.cs" />
+    <Compile Include="1.2.PropertiesDemo.cs" />
+    <Compile Include="6.Static_Vs_NonStatic\LiveExample.cs" />
+    <Compile Include="8.InterfacesImplementation\2.TVControlSystem.cs" />
+    <Compile Include="8.InterfacesImplementation\4.Practices\3.GovermnetDrivingSystem.cs" />
+    <Compile Include="8.InterfacesImplementation\3.Practices\2.GovermnetOrganizationSystem.cs" />
+    <Compile Include="8.InterfacesImplementation\1.Interface_basics.cs" />
+    <Compile Include="8.InterfacesImplementation\2.Practices\1.IHouseContractor.cs" />
+    <Compile Include="8.InterfacesImplementation\2.Practices\2.Houses.cs" />
+    <Compile Include="8.InterfacesImplementation\2.Practices\3.MultipleInterfaces.cs" />
+    <Compile Include="8.InterfacesImplementation\3.GovermnetDrivingSystem.cs" />
+    <Compile Include="8.InterfacesImplementation\5.Practices\5.TVControlSystem.cs" />
+    <Compile Include="7.Inheritance\1.Inhertiance.cs" />
+    <Compile Include="7.Inheritance\2.LiveExample.cs" />
+    <Content Include="7.Inheritance\Notes.txt" />
+    <Compile Include="7.Inheritance\Practices\1.Inheritance.cs" />
+    <Compile Include="7.Inheritance\Practices\3.LiveExample.cs" />
+    <Compile Include="9.Abstraction\Practices\4.Bank_Abstraction.cs" />
+    <Compile Include="9.Abstraction\Practices\1.Cars_Abstraction.cs" />
+    <Compile Include="11.Polymorphism\1.Practices_BankSystem\1.CompileTime.cs" />
+    <Compile Include="11.Polymorphism\1.Practices_BankSystem\2.Runtime.cs" />
+    <Compile Include="Backup\1.2.PropertiesDemo.cs" />
+    <Compile Include="Mutiple_Classes_2.cs" />
+    <Compile Include="4.Namespaces\1.AllFiles.cs" />
+    <Compile Include="5.Static_Classes.cs" />
+    <Compile Include="6.Static_Vs_NonStatic\2.Members.cs" />
+    <Compile Include="6.Static_Vs_NonStatic\3.InstanceState%28optional%29.cs" />
+    <Compile Include="4.Namespaces\2.ExcelFilesClass.cs" />
+    <Compile Include="4.Namespaces\5.MainProgram.cs" />
+    <Compile Include="4.Namespaces\3.PDFFilesClass.cs" />
+    <Compile Include="4.Namespaces\4.WordFilesClass.cs" />
+    <Compile Include="6.Static_Vs_NonStatic\1.Instantiate.cs" />
+    <Compile Include="8.InterfacesImplementation\1.Practices\1.Interface.cs" />
+    <Compile Include="8.InterfacesImplementation\1.Practices\2.Multiple_interfaces.cs" />
+    <Compile Include="8.InterfacesImplementation\1.Practices\3.MotorsCompay.cs" />
+    <Compile Include="8.InterfacesImplementation\1.Practices\4.SoftwareCompany.cs" />
+    <Compile Include="8.InterfacesImplementation\1.Practices\5.ExecutionContext.cs" />
+    <Compile Include="9.Abstraction\Practices\3.Games_Abstraction.cs" />
+    <Compile Include="9.Abstraction\Practices\2.Electronics_Abstraction.cs" />
+    <Compile Include="11.Polymorphism\1.CompileTime.cs" />
+    <Compile Include="11.Polymorphism\2.Practices_Runtime\2.Runtime.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="4.Namespaces\Namespace_Notes.txt" />
+    <Content Include="HomeWork.txt" />
+    <Content Include="Notes.txt" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,3 @@
+﻿
+What is the Namespace?
+A namespace in C# is a way to organize and group related classes, interfaces, structs, enums, and delegates. It helps to avoid naming conflicts by providing a way to distinguish between classes with the same name but in different namespaces. Namespaces are declared using the namespace keyword.

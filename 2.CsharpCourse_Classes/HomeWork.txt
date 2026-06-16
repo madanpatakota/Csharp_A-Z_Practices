@@ -1,0 +1,8 @@
+﻿
+1. Prepare the Example of static class
+2. Prepare the Example of non-static class
+
+3. Prepare the Example of Class which contains the static & non-static class
+
+4. Prepare the example of Abstraction(Take Car as example)
+5. Prepare the example of Polymorphism(Take Employee as example)

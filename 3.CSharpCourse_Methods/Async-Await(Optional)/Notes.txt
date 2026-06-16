@@ -1,0 +1,12 @@
+Without async and await:
+=======================
+
+The PerformTasksWithoutAsyncAwait method starts two CPU-bound tasks using Task.Run and then waits for their completion using Task.WhenAll.
+A continuation is attached to the Task.WhenAll for processing the results once both tasks are completed.
+
+
+
+With async and await:
+=====================
+The PerformTasksWithAsyncAwait method uses async and await to start two asynchronous CPU-bound tasks and then awaits their completion using await.
+The PerformComputationAsync method simulates asynchronous CPU-bound computation using await Task.Delay.

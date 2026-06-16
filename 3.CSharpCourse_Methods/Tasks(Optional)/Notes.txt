@@ -1,0 +1,14 @@
+
+
+
+Without Task.Run: The FileDownloader class sequentially downloads each file in the DownloadFilesSequential method. This means that each file has to wait for the previous one to finish downloading.
+
+
+With Task.Run: The FileDownloader class uses Task.Run to parallelize file downloading in the DownloadFilesParallel method. Each file is downloaded concurrently on a ThreadPool thread, allowing for potentially faster overall downloading.
+
+
+
+
+In tasks.run you have to give the wait all for get the output for get all task outputs..
+
+In Task advanced we are having the list . so people should aware of the list.

@@ -1,0 +1,5 @@
+﻿
+//Create the class with single class and multi interfaces
+
+// Creae the class which should be inherited from Class and interface
+

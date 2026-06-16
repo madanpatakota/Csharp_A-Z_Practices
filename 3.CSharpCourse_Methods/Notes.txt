@@ -1,0 +1,1 @@
+﻿Extension methods in C# allow you to add new methods to existing types without modifying them. They are a powerful feature that enables you to extend the functionality of classes or interfaces without altering their source code

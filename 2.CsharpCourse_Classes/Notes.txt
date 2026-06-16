@@ -1,0 +1,38 @@
+
+
+1. What is class
+2. Cover the single class
+3. Cover the multiple classes
+4. Create the namespace for multiple classes
+5. Create the multiple classes and give them a relationship.
+
+
+If you are not create the namespace then by defualt global namespace will alocate to that class.
+Means that : All types without an explicitly specified namespace belong to the global namespace. This means they are accessible from anywhere within your project without any namespace qualification.
+
+While creating the namespace just create the files class into the pdf , word , excel class files
+and tell the problem.
+
+If you observe between person and the class in namespace in startupproject.
+Here a class in namespace folder starts with namespace .
+
+
+
+Static vs Non-Static Class
+--------------------------
+Instantiation:
+Static classes cannot be instantiated with the new keyword, whereas non-static classes can be instantiated to create objects.
+
+
+Static Members:
+Static classes can only contain static members (methods, fields, properties), while non-static classes can contain both static and instance members.
+
+Instance State:
+Static classes do not have instance state, meaning they cannot store data unique to individual instances. Non-static classes, on the other hand, can maintain instance state.
+
+Inheritance:
+Static classes cannot be inherited from or serve as base classes. Non-static classes can be inherited from and can serve as base classes for other classes.
+
+Use Cases:
+Static classes are suitable for utility classes, extension methods, constants, and singleton patterns where no instance-specific state is required.
+Non-static classes are appropriate for representing entities or concepts that have individual instances with unique states and behaviors, such as objects in an object-oriented design.

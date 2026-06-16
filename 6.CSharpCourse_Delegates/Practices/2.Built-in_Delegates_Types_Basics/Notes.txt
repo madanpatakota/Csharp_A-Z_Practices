@@ -1,0 +1,7 @@
+1. What is Func delegate?
+
+
+2. What is Action delegate?
+
+
+3. What is Predicate delegate ?

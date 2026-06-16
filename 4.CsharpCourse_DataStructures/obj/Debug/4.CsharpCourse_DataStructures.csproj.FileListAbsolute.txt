@@ -1,0 +1,15 @@
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_Multi_DataContainers\4.CsharpCourse_Multi_DataContainers\bin\Debug\4.CsharpCourse_Multi_DataContainers.exe.config
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_Multi_DataContainers\4.CsharpCourse_Multi_DataContainers\bin\Debug\4.CsharpCourse_Multi_DataContainers.exe
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_Multi_DataContainers\4.CsharpCourse_Multi_DataContainers\bin\Debug\4.CsharpCourse_Multi_DataContainers.pdb
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_Multi_DataContainers\4.CsharpCourse_Multi_DataContainers\obj\Debug\4.CsharpCourse_DataStructures.csproj.AssemblyReference.cache
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_Multi_DataContainers\4.CsharpCourse_Multi_DataContainers\obj\Debug\4.CsharpCourse_DataStructures.csproj.CoreCompileInputs.cache
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_Multi_DataContainers\4.CsharpCourse_Multi_DataContainers\obj\Debug\4.CsharpCourse_Multi_DataContainers.exe
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_Multi_DataContainers\4.CsharpCourse_Multi_DataContainers\obj\Debug\4.CsharpCourse_Multi_DataContainers.pdb
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\bin\Debug\4.CsharpCourse_DataStructures.exe.config
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\bin\Debug\4.CsharpCourse_DataStructures.exe
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\bin\Debug\4.CsharpCourse_DataStructures.pdb
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\obj\Debug\4.CsharpCourse_DataStructures.csproj.AssemblyReference.cache
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\obj\Debug\4.CsharpCourse_DataStructures.csproj.CoreCompileInputs.cache
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\obj\Debug\4.CsharpCourse_DataStructures.exe
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\obj\Debug\4.CsharpCourse_DataStructures.pdb
+C:\Education\Training-Repos\5.Csharp-Training-Repos\Repos\4.CsharpCourse_DataContainers\4.CsharpCourse_DataStructures\obj\Debug\4.CsharpCourse_DataStructures.exe.config

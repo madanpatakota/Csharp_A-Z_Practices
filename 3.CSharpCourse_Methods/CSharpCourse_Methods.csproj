@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7553EEB0-3C34-4DEA-BDE3-10A67A5FD9B3}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CSharpCourse_Methods</RootNamespace>
+    <AssemblyName>CSharpCourse_Methods</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>Runtime_Exception_handling_Custom_exception.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="1.Methods_Revision.cs" />
+    <Compile Include="12.Runtime_exception_handle_throw_new.cs" />
+    <Compile Include="14.Runtime_exception_handle_custom_exception.cs" />
+    <Compile Include="13.Runtime_exception_handle_throw_new_Exception_class.cs" />
+    <Compile Include="11.Runtime_exception_handle_try_catch_final.cs" />
+    <Compile Include="10.Runtime_exception_handle.cs" />
+    <Compile Include="3.Method_Preparation_inShort_way.cs" />
+    <Compile Include="4.TypeOfParameters\11.generic_typeParam-withNew.cs" />
+    <Compile Include="4.TypeOfParameters\2.RefTypeParameters\2.Ref_type.cs" />
+    <Compile Include="4.TypeOfParameters\2.RefTypeParameters\4.Ref_vs_Out.cs" />
+    <Compile Include="4.TypeOfParameters\2.RefTypeParameters\3.Out_type.cs" />
+    <Compile Include="4.TypeOfParameters\2.RefTypeParameters\1.In_type.cs" />
+    <Compile Include="4.TypeOfParameters\1.value_typeParam.cs" />
+    <Compile Include="4.TypeOfParameters\4.optional_typeParam.cs" />
+    <Compile Include="4.TypeOfParameters\3.params_typeParam.cs" />
+    <Compile Include="4.TypeOfParameters\6.optional_vs_named.cs" />
+    <Compile Include="4.TypeOfParameters\10.generic_typeParam-withWhere.cs" />
+    <Compile Include="4.TypeOfParameters\9.generic_typeParam-withWhere.cs" />
+    <Compile Include="4.TypeOfParameters\8.generic_typeParam-withEntity.cs" />
+    <Compile Include="4.TypeOfParameters\7.generic_typeParam.cs" />
+    <Compile Include="5.Tasks\4.Task_waitall.cs" />
+    <Compile Include="2.Methods_Advanced.cs" />
+    <Compile Include="5.Tasks\9.Task_delay.cs" />
+    <Compile Include="6.Async-Await\1.Multiple_tasks.cs" />
+    <Compile Include="6.Async-Await\3.Async_call_basics_differentdata.cs" />
+    <Compile Include="6.Async-Await\4.Async-calls_with_await.cs" />
+    <Compile Include="6.Async-Await\2.Async_call_basics.cs" />
+    <Compile Include="6.Async-Await\Practices\4.Student-Tasks-Intermediate.cs" />
+    <Compile Include="6.Async-Await\Practices\5.Student-Tasks-Advanced.cs" />
+    <Compile Include="6.Async-Await\Practices\1.Without_Async-Await_Basics.cs" />
+    <Compile Include="6.Async-Await\Practices\2.With_Async-Await.cs" />
+    <Compile Include="8.ExtensionMethods_DataTypes.cs" />
+    <Compile Include="10.CustomException.cs" />
+    <Compile Include="4.TypeOfParameters\5.named_typeParam.cs" />
+    <Compile Include="7.ExtensionMethods.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="5.Tasks\7.Tasks_different_datatypes_wait.cs" />
+    <Compile Include="5.Tasks\6.Tasks_different_datatypes.cs" />
+    <Compile Include="5.Tasks\5.Tasks_wait.cs" />
+    <Compile Include="5.Tasks\10.Concurrency_Problem.cs" />
+    <Compile Include="5.Tasks\8.Task_whenAll.cs" />
+    <Compile Include="5.Tasks\3.Tasks.cs" />
+    <Compile Include="5.Tasks\2.SyncCall-withDelayResponse.cs" />
+    <Compile Include="5.Tasks\1.SyncCall.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="6.Async-Await\Notes.txt" />
+    <Content Include="Notes.txt" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

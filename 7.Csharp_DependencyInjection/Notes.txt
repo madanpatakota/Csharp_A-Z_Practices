@@ -1,0 +1,21 @@
+What is Dependency Injection (DI)?
+
+Dependency Injection (DI) is a design pattern commonly used in software development, including C#, to achieve loose coupling between components and promote modular, maintainable, and testable code.
+
+In simple terms, Dependency Injection involves injecting the dependencies that a class needs from external sources rather than creating them internally. This allows classes to be more flexible, reusable, and easier to test because they are not tightly coupled to specific implementations of their dependencies.
+
+Why Use Dependency Injection?
+
+Decoupling: Dependency Injection helps decouple components in a system. It reduces the direct dependencies between classes, making the code more modular and easier to maintain.
+
+Testability: It facilitates unit testing by allowing you to easily replace real implementations with mock objects during testing, making it simpler to isolate and test individual components.
+
+Flexibility: It makes your code more flexible and adaptable to change. If you need to change a dependency or use a different implementation, you can do so without modifying the class that uses it.
+
+Can't We Do Anything Without Dependency Injection?
+
+Certainly, you can write code without using Dependency Injection, but using it provides several benefits in terms of maintainability, testability, and flexibility. It promotes better software design practices, making your code more modular and easier to extend.
+
+How to Use Dependency Injection in C#?
+
+In C#, you can implement Dependency Injection in several ways. Here's an example using constructor injection:

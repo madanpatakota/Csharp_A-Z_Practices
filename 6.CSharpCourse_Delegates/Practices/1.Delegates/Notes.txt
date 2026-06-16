@@ -1,0 +1,22 @@
+
+
+Topics Need to Cover
+================================================================
+
+What is Delegate?
+
+
+How to Use Delegate?
+
+
+What is Syntax of Delegate?
+
+
+How to Use Syntax of Delegate?
+
+
+
+Advanced
+----------------------------------------------------------------
+Take Employee Example Example
+
